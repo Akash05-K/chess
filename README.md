@@ -122,7 +122,7 @@ The application uses **Tkinter** for the GUI, **python-chess** for chess logic, 
 
 ### Chess Piece Images
 
-Ensure that all chess piece images (e.g., `wP.png`, `bK.png`) are stored in the specified directory (for example, `C:\Users\thees\Pictures\Eko\Eko\eko\CN package\chesspng`). Make sure your code references this folder correctly.
+Ensure that all chess piece images (e.g., `wP.png`, `bK.png`) are stored in the `chesspng` directory within your project. Make sure your code references this folder correctly (typically `./src/chesspng` or the absolute path to it).
 
 ---
 
